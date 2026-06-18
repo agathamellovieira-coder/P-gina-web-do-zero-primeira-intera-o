@@ -1,0 +1,41 @@
+/* Container to center your content and limit its width */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Header styles with the final background and text colors */
+header {
+    background-color: #183C63;
+    color: #FFFFFF;
+}
+
+/* Main content styles */
+main {
+    background-color: #FFFFFF;
+    color: #183C63;
+}
+/* Center and style the main header */
+header {
+    background-color: #183C63;
+    color: #FFFFFF;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Set a specific size for your images/logo */
+img {
+    width: 80px;
+    height: 80px;
+}
+
+/* Creating a class for the red border and padding */
+.content-box {
+    border: 5px solid #cf1010;
+    padding: 16px;
+    max-width: 800px;
+    margin: 20px auto;
+}
